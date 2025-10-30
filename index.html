@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>广东汇赢有限公司 - 专业的商业解决方案提供商</title>
+    <meta name="description" content="广东汇赢有限公司致力于为企业提供高质量的商业解决方案和服务，帮助企业实现可持续发展。">
+    <meta name="keywords" content="广东汇赢, 商业解决方案, 企业服务, 可持续发展">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a56db',
+                        secondary: '#3b82f6',
+                        accent: '#0ea5e9',
+                        dark: '#0f172a',
+                        light: '#f8fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .transition-smooth {
+                transition: all 0.3s ease-in-out;
+            }
+            .hover-lift {
+                transition: transform 0.3s ease;
+            }
+            .hover-lift:hover {
+                transform: translateY(-5px);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-light text-dark">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full z-50 transition-smooth bg-white/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="text-primary text-3xl"><i class="fas fa-building"></i></div>
+                <a href="#" class="text-2xl font-bold text-primary">广东汇赢</a>
+            </div>
+            
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="font-medium hover:text-primary transition-smooth">首页</a>
+                <a href="#about" class="font-medium hover:text-primary transition-smooth">关于我们</a>
+                <a href="#services" class="font-medium hover:text-primary transition-smooth">服务项目</a>
+                <a href="#cases" class="font-medium hover:text-primary transition-smooth">成功案例</a>
+                <a href="#news" class="font-medium hover:text-primary transition-smooth">新闻资讯</a>
+                <a href="#contact" class="font-medium hover:text-primary transition-smooth">联系我们</a>
+            </nav>
+            
+            <!-- 联系按钮 -->
+            <div class="hidden md:block">
+                <a href="#contact" class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-full font-medium transition-smooth">
+                    立即咨询
+                </a>
+            </div>
+            
+            <!-- 移动端菜单按钮 -->
+            <button id="menu-toggle" class="md:hidden text-dark text-2xl focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="md:hidden bg-white shadow-lg absolute w-full left-0 top-full transform -translate-y-full opacity-0 transition-all duration-300 pointer-events-none">
+            <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+                <a href="#home" class="font-medium py-2 border-b border-gray-100 hover:text-primary transition-smooth">首页</a>
+                <a href="#about" class="font-medium py-2 border-b border-gray-100 hover:text-primary transition-smooth">关于我们</a>
+                <a href="#services" class="font-medium py-2 border-b border-gray-100 hover:text-primary transition-smooth">服务项目</a>
+                <a href="#cases" class="font-medium py-2 border-b border-gray-100 hover:text-primary transition-smooth">成功案例</a>
+                <a href="#news" class="font-medium py-2 border-b border-gray-100 hover:text-primary transition-smooth">新闻资讯</a>
+                <a href="#contact" class="font-medium py-2 hover:text-primary transition-smooth">联系我们</a>
+                <a href="#contact" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full font-medium transition-smooth text-center">
+                    立即咨询
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主横幅 -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-32 bg-gradient-to-br from-primary/5 to-secondary/5">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold leading-tight text-shadow mb-6">
+                        专业商业解决方案<br>
+                        <span class="text-primary">助力企业腾飞</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                        广东汇赢有限公司专注于为企业提供全方位的商业服务和解决方案，帮助企业实现高效运营和可持续发展。
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#services" class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-full font-medium text-center transition-smooth hover-lift">
+                            了解服务
+                        </a>
+                        <a href="#contact" class="border-2 border-primary text-primary hover:bg-primary/5 px-8 py-4 rounded-full font-medium text-center transition-smooth hover-lift">
+                            联系我们
+                        </a>
+                    </div>
+                    <div class="mt-12 flex items-center space-x-8">
+                        <div class="flex -space-x-2">
+                            <img src="https://picsum.photos/id/1/100/100" alt="客户头像" class="w-10 h-10 rounded-full border-2 border-white">
+                            <img src="https://picsum.photos/id/2/100/100" alt="客户头像" class="w-10 h-10 rounded-full border-2 border-white">
+                            <img src="https://picsum.photos/id/3/100/100" alt="客户头像" class="w-10 h-10 rounded-full border-2 border-white">
+                            <img src="https://picsum.photos/id/4/100/100" alt="客户头像" class="w-10 h-10 rounded-full border-2 border-white">
+                        </div>
+                        <div>
+                            <div class="text-yellow-400 flex">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="text-sm text-gray-600">超过<span class="font-bold text-primary">100+</span>企业的信赖选择</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-64 h-64 bg-accent/20 rounded-full blur-3xl"></div>
+                        <div class="absolute -bottom-4 -right-4 w-64 h-64 bg-primary/20 rounded-full blur-3xl"></div>
+                        <img src="https://picsum.photos/id/325/800/600" alt="商业解决方案" class="w-full h-auto rounded-2xl shadow-xl relative z-10">
+                        <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg z-20 hover-lift">
+                            <div class="flex items-center space-x-3">
+                                <div class="bg-primary/20 p-3 rounded-full">
+                                    <i class="fas fa-chart-line text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold">98%</p>
+                                    <p class="text-sm text-gray-600">客户满意度</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户标志 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <p class="text-center text-gray-500 mb-12">值得信赖的合作伙伴</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center justify-items-center">
+                <div class="text-gray-400 hover:text-primary transition-smooth">
+                    <i class="fas fa-building text-4xl"></i>
+                    <p class="mt-2 text-sm">企业A</p>
+                </div>
+                <div class="text-gray-400 hover:text-primary transition-smooth">
+                    <i class="fas fa-building text-4xl"></i>
+                    <p class="mt-2 text-sm">企业B</p>
+                </div>
+                <div class="text-gray-400 hover:text-primary transition-smooth">
+                    <i class="fas fa-building text-4xl"></i>
+                    <p class="mt-2 text-sm">企业C</p>
+                </div>
+                <div class="text-gray-400 hover:text-primary transition-smooth">
+                    <i class="fas fa-building text-4xl"></i>
+                    <p class="mt-2 text-sm">企业D</p>
+                </div>
+                <div class="text-gray-400 hover:text-primary transition-smooth">
+                    <i class="fas fa-building text-4xl"></i>
+                    <p class="mt-2 text-sm">企业E</p>
+                </div>
+                <div class="text-gray-400 hover:text-primary transition-smooth">
+                    <i class="fas fa-building text-4xl"></i>
+                    <p class="mt-2 text-sm">企业F</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">关于我们</span>
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-6">广东汇赢 - 您值得信赖的商业伙伴</h2>
+                <p class="text-gray-600">广东汇赢有限公司成立于2021年，是一家专业的商业解决方案提供商，致力于为企业提供全方位的服务和支持。</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <div class="relative">
+                        <img src="https://picsum.photos/id/180/600/700" alt="公司办公环境" class="w-full h-auto rounded-xl shadow-lg">
+                        <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-lg shadow-lg hidden md:block">
+                            <div class="flex items-center space-x-3">
+                                <div>
+                                    <p class="text-2xl font-bold">13+</p>
+                                    <p class="text-sm text-gray-600">年行业经验</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-bold mb-6">我们的使命与愿景</h3>
+                    <p class="text-gray-600 mb-6">
+                        我们的使命是通过提供高质量的商业解决方案，帮助企业提高运营效率，降低成本，实现可持续发展。我们的愿景是成为行业领先的商业服务提供商，为客户创造更大的价值。
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start space-x-3">
+                            <div class="mt-1 bg-primary/20 p-2 rounded-full">
+                                <i class="fas fa-check text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">专业团队</h4>
+                                <p class="text-gray-600">拥有一支经验丰富、专业素质高的团队</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="mt-1 bg-primary/20 p-2 rounded-full">
+                                <i class="fas fa-check text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">创新服务</h4>
+                                <p class="text-gray-600">不断创新服务模式，满足客户多样化需求</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="mt-1 bg-primary/20 p-2 rounded-full">
+                                <i class="fas fa-check text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">客户至上</h4>
+                                <p class="text-gray-600">始终把客户需求放在首位，提供优质服务</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-sm hover-lift">
+                            <p class="text-4xl font-bold text-primary mb-2">100+</p>
+                            <p class="text-gray-600">成功案例</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm hover-lift">
+                            <p class="text-4xl font-bold text-primary mb-2">50+</p>
+                            <p class="text-gray-600">专业顾问</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                        了解更多关于我们
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务项目 -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">服务项目</span>
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-6">我们提供的专业服务</h2>
+                <p class="text-gray-600">我们拥有丰富的行业经验和专业知识，为客户提供全方位的商业解决方案，满足不同企业的需求。</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 服务卡片1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="bg-primary/20 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-briefcase text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">企业管理咨询</h3>
+                    <p class="text-gray-600 mb-6">为企业提供战略规划、组织架构优化、流程再造等管理咨询服务，帮助企业提升管理水平和运营效率。</p>
+                    <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                        了解详情
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服务卡片2 -->
+                <div class="bg-gray-50 rounded-2xl p-8 shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="bg-primary/20 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-pie text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">财务管理服务</h3>
+                    <p class="text-gray-600 mb-6">提供财务分析、税务筹划、预算管理等专业服务，帮助企业优化财务结构，降低财务风险。</p>
+                    <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                        了解详情
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服务卡片3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="bg-primary/20 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-users text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">人力资源管理</h3>
+                    <p class="text-gray-600 mb-6">提供人才招聘、培训发展、绩效管理等人力资源服务，帮助企业构建高效的人才团队。</p>
+                    <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                        了解详情
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服务卡片4 -->
+                <div class="bg-gray-50 rounded-2xl p-8 shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="bg-primary/20 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-laptop-code text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">数字化转型</h3>
+                    <p class="text-gray-600 mb-6">帮助企业进行数字化转型，提供信息化系统建设、数据分析、智能制造等解决方案。</p>
+                    <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                        了解详情
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服务卡片5 -->
+                <div class="bg-gray-50 rounded-2xl p-8 shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="bg-primary/20 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-globe text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">市场营销策划</h3>
+                    <p class="text-gray-600 mb-6">提供市场调研、品牌建设、营销策略等服务，帮助企业提升市场竞争力和品牌影响力。</p>
+                    <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                        了解详情
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- 服务卡片6 -->
+                <div class="bg-gray-50 rounded-2xl p-8 shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="bg-primary/20 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">法律合规咨询</h3>
+                    <p class="text-gray-600 mb-6">提供企业法律风险评估、合同审查、知识产权保护等服务，帮助企业规避法律风险。</p>
+                    <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                        了解详情
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成功案例 -->
+    <section id="cases" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">成功案例</span>
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-6">我们的客户成功故事</h2>
+                <p class="text-gray-600">通过我们的专业服务，帮助众多企业解决了实际问题，实现了业务增长和转型升级。</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 案例卡片1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/id/20/600/400" alt="企业管理咨询案例" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-primary text-white text-sm font-medium px-3 py-1 rounded-full">
+                            管理咨询
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">某制造业企业管理优化</h3>
+                        <p class="text-gray-600 mb-4">帮助客户优化组织结构，重构业务流程，提高生产效率30%，降低运营成本15%。</p>
+                        <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                            查看详情
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 案例卡片2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/id/26/600/400" alt="财务管理服务案例" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-primary text-white text-sm font-medium px-3 py-1 rounded-full">
+                            财务管理
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">某科技公司财务优化方案</h3>
+                        <p class="text-gray-600 mb-4">为客户提供全面的财务分析和税务筹划服务，帮助企业节约税务成本20%。</p>
+                        <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                            查看详情
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 案例卡片3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/id/42/600/400" alt="数字化转型案例" class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-primary text-white text-sm font-medium px-3 py-1 rounded-full">
+                            数字化转型
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">某零售企业数字化转型项目</h3>
+                        <p class="text-gray-600 mb-4">帮助客户建立全渠道销售系统，实现线上线下一体化运营，销售额增长45%。</p>
+                        <a href="#contact" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                            查看详情
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full font-medium transition-smooth hover-lift inline-block">
+                    查看更多案例
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户评价 -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">客户评价</span>
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-6">客户对我们的评价</h2>
+                <p class="text-gray-600">听听我们的客户怎么说，他们的成功就是我们最大的动力。</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 评价卡片1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm hover-lift transition-smooth">
+                    <div class="text-yellow-400 flex mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        "广东汇赢的管理咨询服务帮助我们成功优化了业务流程，提高了运营效率，降低了成本。他们的专业团队提供了非常有价值的建议和支持。"
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/id/64/100/100" alt="客户头像" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">张先生</h4>
+                            <p class="text-sm text-gray-500">某制造企业 CEO</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 评价卡片2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm hover-lift transition-smooth">
+                    <div class="text-yellow-400 flex mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        "感谢广东汇赢团队为我们提供的财务管理服务，他们的专业知识和丰富经验帮助我们优化了财务结构，节约了大量成本。"
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/id/65/100/100" alt="客户头像" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">李女士</h4>
+                            <p class="text-sm text-gray-500">某科技公司 CFO</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 评价卡片3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm hover-lift transition-smooth">
+                    <div class="text-yellow-400 flex mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        "广东汇赢的数字化转型服务帮助我们成功实现了业务模式的创新，提升了市场竞争力。他们的团队非常专业，服务态度也很好。"
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/id/91/100/100" alt="客户头像" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">王先生</h4>
+                            <p class="text-sm text-gray-500">某零售企业 总经理</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 新闻资讯 -->
+    <section id="news" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">新闻资讯</span>
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-6">最新行业动态</h2>
+                <p class="text-gray-600">了解行业最新趋势和动态，获取专业的商业洞察和分析。</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 新闻卡片1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/id/119/600/400" alt="新闻图片" class="w-full h-52 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                            <p class="text-white text-sm">2023年12月15日</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">数字化转型如何助力企业应对市场挑战</h3>
+                        <p class="text-gray-600 mb-4">在当今快速变化的市场环境中，数字化转型已成为企业提升竞争力的关键因素...</p>
+                        <a href="#" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                            阅读全文
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 新闻卡片2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/id/180/600/400" alt="新闻图片" class="w-full h-52 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                            <p class="text-white text-sm">2023年11月28日</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">企业管理创新的五大趋势分析</h3>
+                        <p class="text-gray-600 mb-4">随着市场环境的变化，企业管理也在不断创新，以下是当前企业管理创新的五大趋势...</p>
+                        <a href="#" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                            阅读全文
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 新闻卡片3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover-lift transition-smooth hover:shadow-md">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/id/235/600/400" alt="新闻图片" class="w-full h-52 object-cover transition-transform duration-500 hover:scale-110">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+                            <p class="text-white text-sm">2023年10月15日</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">财务管理如何支持企业可持续发展</h3>
+                        <p class="text-gray-600 mb-4">财务管理在企业可持续发展中扮演着重要角色，本文将探讨财务管理如何支持企业实现可持续发展...</p>
+                        <a href="#" class="inline-flex items-center font-medium text-primary hover:text-primary/80 transition-smooth">
+                            阅读全文
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="border-2 border-primary text-primary hover:bg-primary/5 px-8 py-3 rounded-full font-medium transition-smooth hover-lift inline-block">
+                    查看更多资讯
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <span class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">联系我们</span>
+                    <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-6">随时为您提供专业支持</h2>
+                    <p class="text-gray-600 mb-8">
+                        无论您有任何问题或需求，都可以通过以下方式联系我们，我们的专业团队将竭诚为您服务。
+                    </p>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-primary/20 p-3 rounded-full">
+                                <i class="fas fa-map-marker-alt text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">公司地址</h4>
+                                <p class="text-gray-600">广东省阳江市江城区碧湖三路22号</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-primary/20 p-3 rounded-full">
+                                <i class="fas fa-phone text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">联系电话</h4>
+                                <p class="text-gray-600">18819890088</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-primary/20 p-3 rounded-full">
+                                <i class="fas fa-envelope text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">电子邮箱</h4>
+                                <p class="text-gray-600">1181797326@qq.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-primary/20 p-3 rounded-full">
+                                <i class="fas fa-clock text-primary"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">工作时间</h4>
+                                <p class="text-gray-600">周一至周五：9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-primary/20 hover:bg-primary/30 p-3 rounded-full transition-smooth">
+                            <i class="fab fa-weixin text-primary text-xl"></i>
+                        </a>
+                        <a href="#" class="bg-primary/20 hover:bg-primary/30 p-3 rounded-full transition-smooth">
+                            <i class="fab fa-weibo text-primary text-xl"></i>
+                        </a>
+                        <a href="#" class="bg-primary/20 hover:bg-primary/30 p-3 rounded-full transition-smooth">
+                            <i class="fab fa-linkedin text-primary text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-sm">
+                        <h3 class="text-2xl font-bold mb-6">发送咨询</h3>
+                        <form id="contact-form" class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-gray-700 mb-2">姓名</label>
+                                    <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-smooth" placeholder="请输入您的姓名" required>
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">电话</label>
+                                    <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-smooth" placeholder="请输入您的电话" required>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">邮箱</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-smooth" placeholder="请输入您的邮箱" required>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">咨询主题</label>
+                                <select id="subject" name="subject" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-smooth" required>
+                                    <option value="">请选择咨询主题</option>
+                                    <option value="management">企业管理咨询</option>
+                                    <option value="finance">财务管理服务</option>
+                                    <option value="hr">人力资源管理</option>
+                                    <option value="digital">数字化转型</option>
+                                    <option value="marketing">市场营销策划</option>
+                                    <option value="legal">法律合规咨询</option>
+                                    <option value="other">其他服务</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-2">咨询内容</label>
+                                <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-smooth" placeholder="请输入您的咨询内容" required></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-lg transition-smooth hover-lift">
+                                    提交咨询
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地图 -->
+    <section class="py-0">
+        <div class="h-96 bg-gray-200">
+            <!-- 这里可以嵌入真实的地图，现在使用占位图 -->
+            <img src="https://picsum.photos/id/1015/1920/600" alt="公司位置地图" class="w-full h-full object-cover">
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="text-white text-3xl"><i class="fas fa-building"></i></div>
+                        <h3 class="text-2xl font-bold">广东汇赢</h3>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        广东汇赢有限公司是一家专业的商业解决方案提供商，致力于为企业提供全方位的服务和支持。
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-white/10 hover:bg-white/20 p-2 rounded-full transition-smooth">
+                            <i class="fab fa-weixin text-white"></i>
+                        </a>
+                        <a href="#" class="bg-white/10 hover:bg-white/20 p-2 rounded-full transition-smooth">
+                            <i class="fab fa-weibo text-white"></i>
+                        </a>
+                        <a href="#" class="bg-white/10 hover:bg-white/20 p-2 rounded-full transition-smooth">
+                            <i class="fab fa-linkedin text-white"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">快速链接</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-smooth">首页</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-smooth">关于我们</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-smooth">服务项目</a></li>
+                        <li><a href="#cases" class="text-gray-400 hover:text-white transition-smooth">成功案例</a></li>
+                        <li><a href="#news" class="text-gray-400 hover:text-white transition-smooth">新闻资讯</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-smooth">联系我们</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">服务项目</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">企业管理咨询</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">财务管理服务</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">人力资源管理</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">数字化转型</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">市场营销策划</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-smooth">法律合规咨询</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">联系信息</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+                            <span class="text-gray-400">广东省阳江市江城区碧湖三路22号</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-phone text-primary"></i>
+                            <span class="text-gray-400">18819890088</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-envelope text-primary"></i>
+                            <span class="text-gray-400">1181797326@qq.com.com</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-clock text-primary"></i>
+                            <span class="text-gray-400">周一至周五：9:00 - 18:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                        © 2023 广东汇赢有限公司 版权所有 | 粤ICP备12345678号
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition-smooth">隐私政策</a>
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition-smooth">服务条款</a>
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition-smooth">网站地图</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary hover:bg-primary/90 text-white p-3 rounded-full shadow-lg transform translate-y-20 opacity-0 transition-all duration-300 z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript  -->
+    <script src="js/script.js"></script>
+</body>
+</html>
